@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://congminh090800.github.io/practice-note-site/sitemap-features.xml
+Sitemap: https://congminh090800.github.io/practice-note-site/sitemap.xml
