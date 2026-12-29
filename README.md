@@ -11,3 +11,6 @@ copy it again:
 ```bash
 sed 's#^<url><loc>https://congminh090800.github.io/practice-note-site/</loc>#<url><loc>https://congminh090800.github.io/</loc></url>\n&#' ../practice-note-site/sitemap-features.xml > sitemap.xml
 ```
+
+`app-ads.txt` says that the ads in the owner's games are sold by their AdMob account. AdMob and advertisers read it only
+here, at the root of the developer website that the store page names.
