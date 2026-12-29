@@ -1,0 +1,6 @@
+# Minh Le
+
+> Independent developer of Practice Note and Silent Dungeon: Infinity Magic.
+
+- [Practice Note](https://congminh090800.github.io/practice-note-site/en/): a handwriting note app with AI for iPad, iPhone and Android.
+- [Silent Dungeon: Infinity Magic](https://congminh090800.github.io/silent-dungeon-site/): a single-player action roguelike RPG in which you fuse spells into new ones. In plain text: [llms.txt](https://congminh090800.github.io/silent-dungeon-site/llms.txt)

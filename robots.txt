@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://congminh090800.github.io/sitemap.xml
 Sitemap: https://congminh090800.github.io/practice-note-site/sitemap-features.xml
 Sitemap: https://congminh090800.github.io/practice-note-site/sitemap.xml
+Sitemap: https://congminh090800.github.io/silent-dungeon-site/sitemap.xml
